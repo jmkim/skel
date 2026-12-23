@@ -9,6 +9,10 @@ alias ag-copyright="ag -i 'copyright .*'"
 # screen aliases
 alias sc='screen -R'
 
+# tmux aliases
+alias tc='tmux new-session -A -s'
+alias tl='tmux list-sessions'
+
 # arm aliases
 alias arm='sudo -u debian-tor arm'
 
