@@ -39,5 +39,6 @@ fi
 # GPG_TTY
 export GPG_TTY="$(tty)"
 
-# Disable mouse on Claude Code
+# Claude Code
 export CLAUDE_CODE_DISABLE_MOUSE=1
+export CLAUDE_CODE_NO_FLICKER=1
